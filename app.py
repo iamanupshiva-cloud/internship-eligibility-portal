@@ -98,7 +98,7 @@ if st.button("Check Eligibility", type="primary", width="stretch"):
         st.error("Not eligible due to insufficient MTech CGPA.")
     else:
         st.success(f"Congratulations! You are eligible for the Internship at {company}.")
-        st.balloons() 
+        st.balloons()
 
 
 
@@ -116,5 +116,6 @@ if st.button("Check Eligibility", type="primary", width="stretch"):
 
 
 st.divider()
-st.caption("Developed by shiva❤️ with love in NIT Jamshedpur")
+st.caption("Developed by shiva❤️ with love at NIT Jamshedpur")
+st.caption("T&P Cell NIT Jamshedpur")
 st.caption("Student-developed tool. Verify eligibility with the official recruitment notice.")
